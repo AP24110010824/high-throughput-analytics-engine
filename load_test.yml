@@ -1,0 +1,21 @@
+config:
+  target: 'http://localhost:3000'
+  phases:
+    - duration: 10
+      arrivalRate: 50
+      name: Warm up phase
+    - duration: 20
+      arrivalRate: 200
+      name: Sustained max load
+scenarios:
+  - name: "Send Analytics Event"
+    flow:
+      - post:
+          url: "/track"
+          headers:
+            x-api-key: "sk_test_12345"
+            Content-Type: "application/json"
+          json:
+            userId: "user_test_999"
+            eventType: "page_view"
+            timestamp: 1718300000
