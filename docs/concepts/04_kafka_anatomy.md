@@ -8,15 +8,15 @@ We placed Kafka between the API and the Database. Kafka acts as a highly durable
 
 ```mermaid
 flowchart TB
-    subgraph Topic: "analytics-events"
+    subgraph Topic ["Topic: analytics-events"]
         direction LR
         
-        subgraph Partition 0 (Parallel Lane 1)
+        subgraph Partition0 ["Partition 0 (Parallel Lane 1)"]
             direction LR
             E0["Offset 0<br/>(Event)"] --> E1["Offset 1<br/>(Event)"]
         end
         
-        subgraph Partition 1 (Parallel Lane 2)
+        subgraph Partition1 ["Partition 1 (Parallel Lane 2)"]
             direction LR
             E3["Offset 0<br/>(Event)"] --> E4["Offset 1<br/>(Event)"]
         end

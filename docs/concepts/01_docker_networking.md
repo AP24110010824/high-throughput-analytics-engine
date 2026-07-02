@@ -8,11 +8,11 @@ We orchestrated the entire system using `docker-compose.yml`. This creates a pri
 
 ```mermaid
 flowchart TD
-    subgraph The Public Internet
+    subgraph PublicInternet ["The Public Internet"]
         Client["Client (Hacker or Customer)"]
     end
     
-    subgraph Docker Internal Network (The Tent)
+    subgraph DockerNetwork ["Docker Internal Network (The Tent)"]
         API["Fastify API<br/>(Exposed Port 3000)"]
         Kafka["Kafka Broker<br/>(Internal Port 29092)"]
         Worker["Background Worker<br/>(No Public Ports)"]

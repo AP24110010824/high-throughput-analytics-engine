@@ -8,15 +8,15 @@ We utilized ClickHouse, a Column-Oriented OLAP database designed specifically fo
 
 ```mermaid
 flowchart TD
-    subgraph Hard Drive (Physically Sorted by eventType)
+    subgraph HardDrive ["Hard Drive (Physically Sorted by eventType)"]
         direction TB
         
-        subgraph Block 1 (button_click)
+        subgraph Block1 ["Block 1 (button_click)"]
             B1["button_click | 10:00AM"]
             B2["button_click | 10:01AM"]
         end
         
-        subgraph Block 2 (page_view)
+        subgraph Block2 ["Block 2 (page_view)"]
             P1["page_view | 10:00AM"]
             P2["page_view | 10:02AM"]
         end
