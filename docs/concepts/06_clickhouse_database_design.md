@@ -24,12 +24,12 @@ flowchart TD
 
     Query["Grafana Query:<br/>SELECT * WHERE eventType = 'page_view'"]
     
-    Query --"ClickHouse ignores Block 1<br/>Instantly jumps to Block 2"--> Block 2
+    Query --"ClickHouse ignores Block 1<br/>Instantly jumps to Block 2"--> Block2
     
     classDef block fill:#e0f2fe,stroke:#0ea5e9,color:black;
     classDef query fill:#fef08a,stroke:#a16207,color:black;
     
-    class Block 1 (button_click),Block 2 (page_view) block;
+    class Block1,Block2 block;
     class Query query;
 ```
 

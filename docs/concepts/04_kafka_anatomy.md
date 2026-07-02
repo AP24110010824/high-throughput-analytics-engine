@@ -25,8 +25,8 @@ flowchart TB
     Worker1["Worker Instance A<br/>(Reads Partition 0)"]
     Worker2["Worker Instance B<br/>(Reads Partition 1)"]
 
-    Partition 0 -.-> Worker1
-    Partition 1 -.-> Worker2
+    Partition0 -.-> Worker1
+    Partition1 -.-> Worker2
 ```
 
 ## Key Concepts Covered
