@@ -11,12 +11,12 @@ flowchart TD
     subgraph The Public Internet
         Client["Client (Hacker or Customer)"]
     end
-
+    
     subgraph Docker Internal Network (The Tent)
-        API["Fastify API\n(Exposed Port 3000)"]
-        Kafka["Kafka Broker\n(Internal Port 29092)"]
-        Worker["Background Worker\n(No Public Ports)"]
-        DB["ClickHouse\n(Internal Port 8123)"]
+        API["Fastify API<br/>(Exposed Port 3000)"]
+        Kafka["Kafka Broker<br/>(Internal Port 29092)"]
+        Worker["Background Worker<br/>(No Public Ports)"]
+        DB["ClickHouse<br/>(Internal Port 8123)"]
     end
 
     Client -- "HTTP POST (Port 3000)" --> API
